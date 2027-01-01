@@ -4,6 +4,8 @@
 
 We build practical software for self-hosted AI, developer workflows, and local media tools. This page is the catalog of projects published by RKTMedia.
 
+**[RKTSocial](https://rktsocial.com/)** is my site for [technical articles](https://rktsocial.com/blog) and [free online tools](https://rktsocial.com/tools) in Russian. I'm available for paid development, integration and maintenance work, including on existing projects. [Discuss a project](https://rktsocial.com/).
+
 ## Projects
 
 | Project | Description | Languages / areas |
@@ -19,6 +21,8 @@ Canonical project development remains on the RKTMedia GitLab. GitHub is the publ
 ## Открытые проекты RKTMedia
 
 Мы разрабатываем практичные решения для локального ИИ, инструментов разработчика и работы с медиа. Здесь собран каталог проектов RKTMedia.
+
+На моём сайте [RKTSocial](https://rktsocial.com/) выходят [технические статьи](https://rktsocial.com/blog) и доступны [онлайн-инструменты](https://rktsocial.com/tools). Беру на заказ разработку, интеграции и сопровождение, в том числе доработку чужих проектов. [Обсудить задачу](https://rktsocial.com/).
 
 | Проект | Описание | Технологии и области |
 | --- | --- | --- |
