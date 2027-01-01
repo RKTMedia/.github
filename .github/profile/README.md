@@ -8,7 +8,7 @@ We build practical software for self-hosted AI and developer workflows. This pag
 | --- | --- | --- |
 | [RKT AI Platform](https://github.com/RKTMedia/rkt-ai-platform) | Self-hosted Windows AI workspace with a desktop Client, Server control plane, and Agent runtime. | Python, Qt, AI, MCP |
 
-Project source development remains on the RKTMedia GitLab. Public GitHub repositories contain sanitized source releases and receive updates from the canonical GitLab projects.
+Canonical project development remains on the RKTMedia GitLab. GitHub is the public catalog and release surface for sanitized source.
 
 ## Открытые проекты RKTMedia
 
@@ -18,4 +18,4 @@ Project source development remains on the RKTMedia GitLab. Public GitHub reposit
 | --- | --- | --- |
 | [RKT AI Platform](https://github.com/RKTMedia/rkt-ai-platform) | Самостоятельно разворачиваемая AI-платформа для Windows: Client, управляющий Server и Agent runtime. | Python, Qt, AI, MCP |
 
-Основная разработка ведётся в GitLab RKTMedia. Публичные репозитории GitHub содержат очищенные версии исходников и синхронизируются из канонических проектов GitLab.
+Каноническая разработка ведётся в GitLab RKTMedia. GitHub служит публичным каталогом и площадкой для очищенных исходников и релизов.
