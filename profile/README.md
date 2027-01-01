@@ -1,5 +1,7 @@
 # RKTMedia Open Source
 
+[Contributing / Как участвовать](https://github.com/RKTMedia/.github/blob/main/CONTRIBUTING.md) · [Repositories / Репозитории](https://github.com/orgs/RKTMedia/repositories)
+
 We build practical software for self-hosted AI, developer workflows, and local media tools. This page is the catalog of projects published by RKTMedia.
 
 ## Projects
