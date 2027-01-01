@@ -1,21 +1,29 @@
 # RKTMedia Open Source
 
-We build practical software for self-hosted AI and developer workflows. This page is the catalog of projects published by RKTMedia.
+We build practical software for self-hosted AI, developer workflows, and local media tools. This page is the catalog of projects published by RKTMedia.
 
 ## Projects
 
 | Project | Description | Languages / areas |
 | --- | --- | --- |
 | [RKT AI Platform](https://github.com/RKTMedia/rkt-ai-platform) | Self-hosted Windows AI workspace with a desktop Client, Server control plane, and Agent runtime. | Python, Qt, AI, MCP |
+| [RKT Tools API](https://github.com/RKTMedia/rkt-tools-api) | Self-hosted API for website and domain diagnostics. | TypeScript, Node.js, web diagnostics |
+| [Excel DB to XLSX](https://github.com/RKTMedia/excel-db-to-xlsx) | Batch export of SQLite database tables to Excel workbooks. | Python, SQLite, XLSX |
+| [RKTDVR](https://github.com/RKTMedia/rktdvr) | Self-hosted Windows RTSP camera recording and browser playback. | Python, Windows, RTSP, HLS |
+| [RKT Music Collection Tools](https://github.com/RKTMedia/rkt-music-collection-tools) | Local workflow for music collection research and audio auditing. | Python, SQLite, audio tools |
 
 Canonical project development remains on the RKTMedia GitLab. GitHub is the public catalog and release surface for sanitized source.
 
 ## Открытые проекты RKTMedia
 
-Мы разрабатываем практичные решения для локального ИИ и инструментов разработчика. Здесь собран каталог проектов RKTMedia.
+Мы разрабатываем практичные решения для локального ИИ, инструментов разработчика и работы с медиа. Здесь собран каталог проектов RKTMedia.
 
 | Проект | Описание | Технологии и области |
 | --- | --- | --- |
 | [RKT AI Platform](https://github.com/RKTMedia/rkt-ai-platform) | Самостоятельно разворачиваемая AI-платформа для Windows: Client, управляющий Server и Agent runtime. | Python, Qt, AI, MCP |
+| [RKT Tools API](https://github.com/RKTMedia/rkt-tools-api) | Локальный API для диагностики сайтов и доменов. | TypeScript, Node.js, веб-диагностика |
+| [Excel DB to XLSX](https://github.com/RKTMedia/excel-db-to-xlsx) | Пакетный экспорт таблиц SQLite в книги Excel. | Python, SQLite, XLSX |
+| [RKTDVR](https://github.com/RKTMedia/rktdvr) | Самостоятельная запись RTSP-камер и просмотр архива в браузере на Windows. | Python, Windows, RTSP, HLS |
+| [RKT Music Collection Tools](https://github.com/RKTMedia/rkt-music-collection-tools) | Локальный процесс исследования музыкальной коллекции и аудиоаудита. | Python, SQLite, аудиоинструменты |
 
 Каноническая разработка ведётся в GitLab RKTMedia. GitHub служит публичным каталогом и площадкой для очищенных исходников и релизов.
