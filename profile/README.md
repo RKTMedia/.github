@@ -8,6 +8,8 @@ We build practical software for self-hosted AI, developer workflows, and local m
 
 ## Projects
 
+**RKT AI Platform maintainer:** [@RokeT147](https://github.com/RokeT147) · [Windows releases](https://github.com/RKTMedia/rkt-ai-platform/releases) · [Builds and tests](https://github.com/RKTMedia/rkt-ai-platform/actions/workflows/windows.yml) · [How we use Codex](https://github.com/RKTMedia/rkt-ai-platform/blob/main/docs/CODEX.md)
+
 | Project | Description | Languages / areas |
 | --- | --- | --- |
 | [RKT AI Platform](https://github.com/RKTMedia/rkt-ai-platform) | Self-hosted Windows AI workspace with a desktop Client, Server control plane, and Agent runtime. | Python, Qt, AI, MCP |
@@ -19,6 +21,8 @@ We build practical software for self-hosted AI, developer workflows, and local m
 Canonical project development remains on the RKTMedia GitLab. GitHub is the public catalog and release surface for sanitized source.
 
 ## Открытые проекты RKTMedia
+
+**RKT AI Platform сопровождает [@RokeT147](https://github.com/RokeT147).** [Релизы Windows](https://github.com/RKTMedia/rkt-ai-platform/releases) · [Сборки и тесты](https://github.com/RKTMedia/rkt-ai-platform/actions/workflows/windows.yml) · [Как используется Codex](https://github.com/RKTMedia/rkt-ai-platform/blob/main/docs/CODEX.md)
 
 Мы разрабатываем практичные решения для локального ИИ, инструментов разработчика и работы с медиа. Здесь собран каталог проектов RKTMedia.
 
